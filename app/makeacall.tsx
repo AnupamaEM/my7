@@ -182,7 +182,7 @@ export default function MakeACall() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    backgroundColor: '#0b0f1a',
+    backgroundColor: '#0E2A44',
   },
   header: {
     flexDirection: 'row',
@@ -191,9 +191,9 @@ const styles = StyleSheet.create({
     paddingTop: 50,
     paddingHorizontal: 20,
     paddingBottom: 20,
-    backgroundColor: '#1a1f2e',
+    backgroundColor: '#173C5E',
     borderBottomWidth: 1,
-    borderBottomColor: '#2a2f3e',
+    borderBottomColor: '#2D4D72',
   },
   backButton: {
     padding: 8,

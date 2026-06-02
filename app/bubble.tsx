@@ -239,16 +239,16 @@ export default function Bubble({
               c={vec(half * 0.65, half * 0.6)}
               r={half}
               colors={[
-                'rgba(255,255,255,0.65)',
-                'rgba(255,182,193,0.55)',
-                'rgba(173,216,230,0.45)',
-                'rgba(144,238,144,0.35)',
+                'rgba(255,255,255,0.70)',
+                'rgba(102,204,255,0.60)',
+                'rgba(123,80,255,0.40)',
+                'rgba(101,239,225,0.30)',
                 'rgba(255,255,255,0.25)',
               ]}
             />
           </Circle>
 
-          <Circle cx={half} cy={half} r={half * 0.98} color="rgba(255,255,255,0.22)">
+          <Circle cx={half} cy={half} r={half * 0.98} color="rgba(255,255,255,0.18)">
             <BlurMask blur={2.5} style="normal" />
           </Circle>
 
@@ -266,9 +266,9 @@ export default function Bubble({
               r={half * 0.9}
               colors={[
                 'rgba(255,255,255,0.0)',
-                'rgba(186,85,211,0.15)',
+                'rgba(123,104,238,0.18)',
                 'rgba(72,209,204,0.18)',
-                'rgba(255,105,180,0.14)',
+                'rgba(67,191,255,0.14)',
               ]}
             />
           </Circle>
@@ -336,11 +336,11 @@ const styles = StyleSheet.create({
   },
   deleteButton: {
     position: 'absolute',
-    backgroundColor: '#ff4444',
+    backgroundColor: '#ff6b81',
     justifyContent: 'center',
     alignItems: 'center',
     elevation: 5,
-    shadowColor: '#000',
+    shadowColor: '#112233',
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.25,
     shadowRadius: 3.84,

@@ -828,7 +828,7 @@ export default function Contacts() {
 const styles = StyleSheet.create({
   container: { 
     flex: 1, 
-    backgroundColor: '#0b0f1a' 
+    backgroundColor: '#0E2A44' 
   },
   fab: {
     position: 'absolute',
