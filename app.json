@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "contactapp",
-    "slug": "contactapp",
+    "name": "my7",
+    "slug": "my7",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "contactapp",
+    "scheme": "my7",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -26,7 +26,7 @@
         "android.permission.READ_CALL_LOG",
         "android.permission.CALL_PHONE"
       ],
-      "package": "com.anonymous.contactApp"
+      "package": "com.anonymous.my7"
     },
     "web": {
       "output": "static",
@@ -51,7 +51,9 @@
         {
           "contactsPermission": "Allow contactApp to access your contacts."
         }
-      ]
+      ],
+      "expo-font",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,
@@ -59,7 +61,7 @@
     },
     "extra": {
       "eas": {
-        "projectId": "82118498-3955-4276-832a-f9b7a9ea2455"
+        "projectId": "9bbd4d66-a7b9-4e94-8dc5-32d5119da4f9"
       }
     }
   }
